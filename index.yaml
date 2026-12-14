@@ -2405,6 +2405,30 @@ entries:
     version: 0.2.0
   flipt-v2:
   - apiVersion: v2
+    appVersion: v2.14.3
+    created: "2026-12-14T23:26:01.108734709Z"
+    description: Flipt v2 is a Git-native, open-source feature flag solution with
+      enhanced authentication and multi-environment support.
+    digest: cb1c40cdc82759802d035156276500770cde00d95498eecac446097b294f8db8
+    home: https://flipt.io
+    keywords:
+    - feature-flags
+    - flipt
+    - configuration
+    - git-native
+    - feature-management
+    maintainers:
+    - name: Flipt
+      url: https://github.com/flipt-io/helm-charts
+    name: flipt-v2
+    sources:
+    - https://github.com/flipt-io/flipt
+    - https://github.com/flipt-io/helm-charts
+    type: application
+    urls:
+    - https://github.com/flipt-io/helm-charts/releases/download/flipt-v2-2.14.3/flipt-v2-2.14.3.tgz
+    version: 2.14.3
+  - apiVersion: v2
     appVersion: v2.14.2
     created: "2026-11-18T20:13:04.212024043Z"
     description: Flipt v2 is a Git-native, open-source feature flag solution with
@@ -3316,4 +3340,4 @@ entries:
     urls:
     - https://github.com/flipt-io/helm-charts/releases/download/flipt-v2-2.0.0-beta/flipt-v2-2.0.0-beta.tgz
     version: 2.0.0-beta
-generated: "2026-11-18T20:13:04.212558328Z"
+generated: "2026-12-14T23:26:01.109246602Z"

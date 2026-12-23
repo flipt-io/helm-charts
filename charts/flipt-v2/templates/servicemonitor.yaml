@@ -4,7 +4,11 @@ kind: ServiceMonitor
 metadata:
   name: {{ template "flipt-v2.fullname" . }}
   {{- with .Values.metrics.serviceMonitor.namespace }}
-  namespace: {{ .Release.Namespace }}
+  namespace: {{ . }}
+  {{- end }}
+  {{- with .Values.metrics.serviceMonitor.annotations }}
+  annotations:
+    {{- toYaml . | nindent 4 }}
   {{- end }}
   labels:
     {{- include "flipt-v2.labels" . | nindent 4 }}
